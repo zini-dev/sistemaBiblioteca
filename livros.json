@@ -1,0 +1,20 @@
+[
+    {
+        "titulo": "Entendendo Algoritmos",
+        "autor": "Aditya Bhargava",
+        "anoPublicado": 2017,
+        "qtdExemplares": 128
+    },
+    {
+        "titulo": "Arquitetura Limpa: o Guia do Artesão Para Estrutura e Design de Software",
+        "autor": "Kevlin Henney",
+        "anoPublicado": 2019,
+        "qtdExemplares": 43
+    },
+    {
+        "titulo": "Lógica de Programação e Algoritmos com Javascript ",
+        "autor": "Edécio Fernando Iepsen",
+        "anoPublicado": 2022,
+        "qtdExemplares": 15
+    }
+]
